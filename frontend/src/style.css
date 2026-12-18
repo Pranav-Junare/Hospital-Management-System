@@ -1,0 +1,41 @@
+:root {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  color: #172b4d;
+  background: #f5f7fa;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; min-height: 100vh; }
+button { font: inherit; }
+
+.page { width: min(880px, calc(100% - 40px)); margin: 0 auto; padding: 64px 0 32px; }
+.topbar { display: flex; align-items: center; gap: 16px; margin-bottom: 36px; }
+.brand-mark { display: grid; width: 48px; height: 48px; place-items: center; border-radius: 14px; background: #186b62; color: white; font: 500 34px/1 'Segoe UI', sans-serif; }
+.eyebrow { margin: 0 0 4px; color: #688078; font-size: 11px; font-weight: 700; letter-spacing: .12em; }
+h1 { margin: 0; font: 700 25px/1.25 'Segoe UI', sans-serif; letter-spacing: -.03em; }
+.connection-card { display: flex; align-items: center; gap: 14px; min-height: 86px; padding: 18px 20px; border: 1px solid #e4e9ee; border-radius: 14px; background: white; box-shadow: 0 5px 18px #23395708; }
+.status-dot { width: 11px; height: 11px; flex: 0 0 auto; border-radius: 50%; background: #e8a432; box-shadow: 0 0 0 4px #e8a43220; }
+.status-dot.online { background: #27a276; box-shadow: 0 0 0 4px #27a27620; }
+.status-dot.offline { background: #d95757; box-shadow: 0 0 0 4px #d9575720; }
+.connection-copy { display: grid; gap: 4px; flex: 1; }
+.connection-copy strong { font-size: 14px; }
+.connection-copy span, .resource-caption { color: #82909d; font-size: 12px; }
+.refresh-button { border: 1px solid #d9e3e1; border-radius: 8px; background: white; color: #186b62; padding: 9px 14px; font-size: 12px; font-weight: 700; cursor: pointer; }
+.refresh-button:hover { background: #f1f8f6; }
+.error-message { margin: 12px 0 0; color: #b63e3e; font-size: 13px; }
+.resource-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 20px; }
+.resource-card { display: flex; min-height: 142px; flex-direction: column; align-items: flex-start; justify-content: center; gap: 7px; padding: 20px; border: 1px solid #e4e9ee; border-radius: 14px; background: white; }
+.resource-label { color: #657581; font-size: 13px; font-weight: 600; }
+.resource-count { color: #186b62; font: 700 34px/1.1 'Segoe UI', sans-serif; letter-spacing: -.04em; }
+footer { margin-top: 34px; color: #91a0aa; font-size: 11px; text-align: center; }
+footer span { padding: 0 5px; }
+
+@media (max-width: 600px) {
+  .page { padding-top: 36px; }
+  .resource-grid { grid-template-columns: 1fr; gap: 10px; }
+  .resource-card { min-height: 112px; }
+  .connection-card { align-items: flex-start; flex-wrap: wrap; }
+  .refresh-button { margin-left: 25px; }
+}
